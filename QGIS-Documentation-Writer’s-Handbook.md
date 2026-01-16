@@ -13,7 +13,7 @@ This handbook provides guidance for writers to ensure that all QGIS documentatio
 
 ## Changelog
 
-Documentation writers should consult the QGIS changelog regularly to understand what has changed in each release. Reviewing the changelog helps identify **new features** and distinguish them from **bug fixes**. It also provides a reliable overview of what has changed for a specific version and supports planning updates. By following the roadmap, writers ensure that documentation accurately reflects QGIS features and behaviour.
+Documentation writers should consult the [QGIS Changelog](https://qgis.org/project/visual-changelogs/) regularly to understand what has changed in each release. Reviewing the changelog helps identify **new features** and distinguish them from **bug fixes**. It also provides a reliable overview of what has changed for a specific version and supports planning updates. By following the roadmap, writers ensure that documentation accurately reflects QGIS features and behaviour.
 
 **Key points to remember:**
 - Identify new features versus bug fixes.  
@@ -24,7 +24,7 @@ Documentation writers should consult the QGIS changelog regularly to understand 
 
 ## LTR vs Testing Documentation
 
-QGIS documentation uses a branching model to separate content for long-term release (LTR) from Testing (latest development version). All pull requests (PRs) are merged into the `master` branch, which represents Testing documentation. Release branches are used mainly for bug fixes and updates relevant to LTR versions.
+QGIS documentation uses a branching model to separate content for long-term release (LTR) from Testing (latest development version). All pull requests (PRs) are merged into the `master` branch, which represents [Testing documentation](https://docs.qgis.org/testing/en/docs/index.html). Release branches are used mainly for bug fixes and updates relevant to LTR versions.
 
 **Important guidelines:**
 - All PRs go to `master` by default (Testing docs).  
@@ -40,7 +40,7 @@ QGIS documentation uses a branching model to separate content for long-term rele
 
 ## Bug Reports
 
-Writers often encounter features early and are in a unique position to spot inconsistencies or unexpected behaviour. When a feature behaves differently than expected, writers should open a bug report in the main QGIS repository. This helps developers address issues promptly and ensures documentation remains accurate.
+Writers often encounter features early and are in a unique position to spot inconsistencies or unexpected behaviour. When a feature behaves differently than expected, writers should open a bug report in the main [QGIS repository](https://github.com/qgis/QGIS). This helps developers address issues promptly and ensures documentation remains accurate.
 
 **Guidelines for bug reporting:**
 - Report unexpected behaviour or inconsistencies.  
@@ -114,7 +114,7 @@ QGIS documentation should be neutral, concise, and instructional. Writers should
 
 ## Pull Request Workflow
 
-When submitting documentation PRs, clarity and completeness are essential. PR titles should reflect the content, such as `DOC: Update description for XYZ`. Always reference related issues or feature PRs.
+When submitting documentation PRs, clarity and completeness are essential. PR titles should reflect the content, such as `Update description for XYZ`. Always reference related issues or feature PRs.
 
 **PR checklist:**
 - Include relevant screenshots or code examples.  
@@ -147,26 +147,4 @@ Before submitting changes, writers should verify updates in QGIS using clean pro
 
 ---
 
-## Reusable Snippets and Templates
-
-To maintain consistency, writers should use predefined patterns for notes, warnings, and tips. Templates for UI instructions, cross-references, and screenshot updates improve readability and efficiency.
-
-**Examples:**
-- `.. note::` for clarifications.  
-- `.. warning::` for potential pitfalls.  
-- `.. tip::` for productivity hints.  
-
----
-
-## Glossary and Terminology
-
-Consistent use of terminology is critical. Writers should use standard abbreviations such as LTR (Long Term Release), CRS (Coordinate Reference System), and PR (Pull Request). The official QGIS glossary is a useful reference to maintain uniformity across chapters.
-
----
-
-## References
-
-Writers should keep easy access to important references, including the changelog, QGIS roadmap, repository links, testing guides, and style guides. Reliable sources help maintain accuracy and speed up the documentation process.
-
----
 
